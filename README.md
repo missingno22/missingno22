@@ -20,3 +20,6 @@ To be honest I mostly vibe code nowadays...
 - I love dogs
 - I want to travel the world
 - I want to make the world a better place
+
+## AI Statement
+I use AI within many of my projects to assist only with the software of my devices. Any AI used will be disclosed within the respective project. 
